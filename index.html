@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f7f5ef">
+    <title>TAFA — Electrical Supply</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="STYLE.CSS">
+</head>
+<body>
+    <div class="announcement">
+        <span>Free delivery on orders over KES 5,000</span>
+        <a href="#products">Shop now</a>
+    </div>
+
+    <header class="site-header">
+        <a class="brand" href="#" aria-label="TAFA home">
+            <span class="brand-mark" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M13.1 2 5 13h6l-.2 9L19 10h-6l.1-8Z"/></svg>
+            </span>
+            <span>TAFA<span class="brand-dot">.</span></span>
+        </a>
+
+        <nav class="desktop-nav" aria-label="Main navigation">
+            <a class="active" href="#">Home</a>
+            <a href="#products">Shop</a>
+            <a href="#categories">Categories</a>
+            <a href="#about">About</a>
+        </nav>
+
+        <div class="header-actions">
+            <button class="icon-button search-toggle" type="button" aria-label="Search">
+                <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg>
+            </button>
+            <button class="icon-button cart-button" type="button" aria-label="Open cart">
+                <svg viewBox="0 0 24 24"><path d="M3 4h2l2.2 10.2a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.6L20.5 8H6.2"/><circle cx="9.5" cy="20" r="1"/><circle cx="17.5" cy="20" r="1"/></svg>
+                <span class="cart-count">0</span>
+            </button>
+            <button class="icon-button menu-button" type="button" aria-label="Open menu">
+                <svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+            </button>
+        </div>
+
+        <div class="search-panel">
+            <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg>
+            <input id="searchInput" type="search" placeholder="Search sockets, switches, breakers..." autocomplete="off">
+            <button class="search-close" type="button" aria-label="Close search">×</button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <p class="eyebrow"><span></span> Built for everyday power</p>
+                <h1>Power every<br><em>space</em> safely.</h1>
+                <p class="hero-copy">Quality electrical fittings and accessories for homes, offices, and worksites.</p>
+                <div class="hero-actions">
+                    <a class="primary-button" href="#products">Shop products
+                        <svg viewBox="0 0 24 24"><path d="M5 12h14M14 7l5 5-5 5"/></svg>
+                    </a>
+                    <a class="text-button" href="#categories">Explore categories</a>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="hero-ring ring-one"></div>
+                <div class="hero-ring ring-two"></div>
+                <div class="hero-badge">
+                    <strong>15+</strong>
+                    <span>Top brands</span>
+                </div>
+                <img src="https://images.unsplash.com/photo-1621905252507-b35492cc74b4?auto=format&fit=crop&w=1100&q=88" alt="Electrician installing a modern electrical fitting">
+            </div>
+        </section>
+
+        <section class="trust-strip" aria-label="Store benefits">
+            <div><strong>Genuine</strong><span>Certified products</span></div>
+            <div><strong>Fast delivery</strong><span>Across Kenya</span></div>
+            <div><strong>Expert support</strong><span>Advice when you need it</span></div>
+            <div><strong>Secure payment</strong><span>Safe checkout</span></div>
+        </section>
+
+        <section class="categories section" id="categories">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow"><span></span> Browse by category</p>
+                    <h2>Everything for a<br>safer connection.</h2>
+                </div>
+                <a class="view-all" href="#products">View all products <span>→</span></a>
+            </div>
+
+            <div class="category-grid">
+                <button class="category-card active" data-category="All">
+                    <span class="category-icon"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3"/><circle cx="9" cy="9" r="1"/><circle cx="15" cy="15" r="1"/></svg></span>
+                    <span><strong>All products</strong><small>View everything</small></span>
+                    <b>→</b>
+                </button>
+                <button class="category-card" data-category="Sockets">
+                    <span class="category-icon"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><circle cx="9" cy="12" r="1.3"/><circle cx="15" cy="12" r="1.3"/></svg></span>
+                    <span><strong>Sockets</strong><small>Power points</small></span>
+                    <b>→</b>
+                </button>
+                <button class="category-card" data-category="Switches">
+                    <span class="category-icon"><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="3"/><rect x="9" y="8" width="6" height="7" rx="2"/></svg></span>
+                    <span><strong>Switches</strong><small>Modern controls</small></span>
+                    <b>→</b>
+                </button>
+                <button class="category-card" data-category="Breakers">
+                    <span class="category-icon"><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="3"/><path d="M12 6v8M9 17h6"/></svg></span>
+                    <span><strong>Breakers</strong><small>Circuit protection</small></span>
+                    <b>→</b>
+                </button>
+            </div>
+        </section>
+
+        <section class="products section" id="products">
+            <div class="product-heading">
+                <div>
+                    <p class="eyebrow"><span></span> Popular right now</p>
+                    <h2>Shop essentials</h2>
+                </div>
+                <div class="filter-pills" aria-label="Product filters">
+                    <button class="filter-pill active" data-category="All">All</button>
+                    <button class="filter-pill" data-category="Sockets">Sockets</button>
+                    <button class="filter-pill" data-category="Switches">Switches</button>
+                    <button class="filter-pill" data-category="Breakers">Breakers</button>
+                    <button class="filter-pill" data-category="Fans">Fans</button>
+                </div>
+            </div>
+            <div class="product-grid" id="productGrid"></div>
+            <p class="empty-state" id="emptyState">No products match your search.</p>
+        </section>
+
+        <section class="about section" id="about">
+            <div class="about-image">
+                <img src="https://images.unsplash.com/photo-1581092921461-eab62e97a780?auto=format&fit=crop&w=1000&q=88" alt="Professional electrical specialist at work">
+            </div>
+            <div class="about-copy">
+                <p class="eyebrow"><span></span> Why choose TAFA</p>
+                <h2>Reliable products.<br>Real expertise.</h2>
+                <p>We source dependable electrical solutions and make it easier to find the right fit for your project.</p>
+                <ul>
+                    <li><span>01</span> Quality you can trust</li>
+                    <li><span>02</span> Clear, practical guidance</li>
+                    <li><span>03</span> Solutions for every scale</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <a class="brand footer-brand" href="#"><span class="brand-mark"><svg viewBox="0 0 24 24"><path d="M13.1 2 5 13h6l-.2 9L19 10h-6l.1-8Z"/></svg></span><span>TAFA<span class="brand-dot">.</span></span></a>
+        <p>Electrical essentials, thoughtfully supplied.</p>
+        <div class="footer-links"><a href="#products">Shop</a><a href="#categories">Categories</a><a href="#about">About</a></div>
+    </footer>
+
+    <aside class="cart-drawer" aria-hidden="true">
+        <div class="cart-header"><h2>Your cart <span class="drawer-count">(0)</span></h2><button class="drawer-close" type="button" aria-label="Close cart">×</button></div>
+        <div class="cart-items" id="cartItems"></div>
+        <div class="cart-footer">
+            <div class="cart-total"><span>Subtotal</span><strong id="cartTotal">KES 0</strong></div>
+            <button class="checkout-button" type="button">Proceed to checkout <span>→</span></button>
+        </div>
+    </aside>
+    <div class="overlay"></div>
+
+    <div class="checkout-modal" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle">
+        <button class="modal-close" type="button" aria-label="Close checkout">×</button>
+        <p class="eyebrow"><span></span> Secure checkout</p>
+        <h2 id="checkoutTitle">Complete your order</h2>
+        <form id="checkoutForm">
+            <label>Full name<input name="name" required placeholder="Your name"></label>
+            <label>Phone number<input name="phone" required placeholder="07xx xxx xxx"></label>
+            <label>Delivery location<textarea name="address" required placeholder="Town, estate or street"></textarea></label>
+            <button class="checkout-button" type="submit">Place order <span id="modalTotal">KES 0</span></button>
+        </form>
+    </div>
+
+    <div class="toast" role="status"></div>
+
+    <script>
+        const products = [
+            { id: 1, name: "Smart Double Socket", category: "Sockets", price: 1200, image: "https://images.unsplash.com/photo-1555967522-37949fc21dca?auto=format&fit=crop&w=700&q=85", badge: "Bestseller" },
+            { id: 2, name: "Modern Light Switch", category: "Switches", price: 680, image: "https://images.unsplash.com/photo-1544724569-5f546fd6f2b5?auto=format&fit=crop&w=700&q=85", badge: "New" },
+            { id: 3, name: "Miniature Circuit Breaker", category: "Breakers", price: 1850, image: "https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=700&q=85", badge: "Popular" },
+            { id: 4, name: "Fan Speed Regulator", category: "Fans", price: 950, image: "https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?auto=format&fit=crop&w=700&q=85", badge: "Essential" },
+            { id: 5, name: "Weatherproof Socket", category: "Sockets", price: 1450, image: "https://images.unsplash.com/photo-1621905251918-48416bd8575a?auto=format&fit=crop&w=700&q=85", badge: "Outdoor" },
+            { id: 6, name: "Three Gang Switch", category: "Switches", price: 1100, image: "https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?auto=format&fit=crop&w=700&q=85", badge: "Modern" },
+            { id: 7, name: "Earth Leakage Breaker", category: "Breakers", price: 3200, image: "https://images.unsplash.com/photo-1580983218765-f663bec07b37?auto=format&fit=crop&w=700&q=85", badge: "Safety" },
+            { id: 8, name: "Ceiling Fan Controller", category: "Fans", price: 1350, image: "https://images.unsplash.com/photo-1530124566582-a618bc2615dc?auto=format&fit=crop&w=700&q=85", badge: "Quiet" }
+        ];
+
+        let activeCategory = "All";
+        let cart = JSON.parse(localStorage.getItem("tafa-cart") || "[]");
+
+        const formatMoney = value => `KES ${value.toLocaleString("en-KE")}`;
+        const productGrid = document.getElementById("productGrid");
+        const cartItems = document.getElementById("cartItems");
+
+        function renderProducts() {
+            const query = document.getElementById("searchInput").value.trim().toLowerCase();
+            const filtered = products.filter(product => {
+                const matchesCategory = activeCategory === "All" || product.category === activeCategory;
+                const matchesSearch = !query || `${product.name} ${product.category}`.toLowerCase().includes(query);
+                return matchesCategory && matchesSearch;
+            });
+
+            productGrid.innerHTML = filtered.map(product => `
+                <article class="product-card">
+                    <div class="product-image">
+                        <span class="product-badge">${product.badge}</span>
+                        <button class="quick-add" type="button" data-id="${product.id}" aria-label="Add ${product.name} to cart">
+                            <svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>
+                        </button>
+                        <img src="${product.image}" alt="${product.name}" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <p>${product.category}</p>
+                        <h3>${product.name}</h3>
+                        <div class="product-bottom"><strong>${formatMoney(product.price)}</strong><button type="button" data-id="${product.id}">Add to cart</button></div>
+                    </div>
+                </article>
+            `).join("");
+            document.getElementById("emptyState").classList.toggle("show", filtered.length === 0);
+        }
+
+        function saveCart() { localStorage.setItem("tafa-cart", JSON.stringify(cart)); }
+
+        function addToCart(id) {
+            const item = cart.find(entry => entry.id === id);
+            if (item) item.quantity += 1;
+            else cart.push({ id, quantity: 1 });
+            saveCart();
+            renderCart();
+            showToast("Added to your cart");
+        }
+
+        function changeQuantity(id, change) {
+            const item = cart.find(entry => entry.id === id);
+            if (!item) return;
+            item.quantity += change;
+            cart = cart.filter(entry => entry.quantity > 0);
+            saveCart();
+            renderCart();
+        }
+
+        function renderCart() {
+            const count = cart.reduce((sum, item) => sum + item.quantity, 0);
+            const total = cart.reduce((sum, item) => {
+                const product = products.find(entry => entry.id === item.id);
+                return sum + (product ? product.price * item.quantity : 0);
+            }, 0);
+            document.querySelector(".cart-count").textContent = count;
+            document.querySelector(".drawer-count").textContent = `(${count})`;
+            document.getElementById("cartTotal").textContent = formatMoney(total);
+            document.getElementById("modalTotal").textContent = formatMoney(total);
+
+            if (!cart.length) {
+                cartItems.innerHTML = `<div class="empty-cart"><svg viewBox="0 0 24 24"><path d="M3 4h2l2.2 10.2a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.6L20.5 8H6.2"/><circle cx="9.5" cy="20" r="1"/><circle cx="17.5" cy="20" r="1"/></svg><h3>Your cart is empty</h3><p>Add something dependable to get started.</p></div>`;
+                return;
+            }
+
+            cartItems.innerHTML = cart.map(entry => {
+                const product = products.find(item => item.id === entry.id);
+                return `<div class="cart-item">
+                    <img src="${product.image}" alt="${product.name}">
+                    <div class="cart-item-info"><h3>${product.name}</h3><p>${formatMoney(product.price)}</p>
+                        <div class="quantity"><button type="button" data-change="-1" data-id="${product.id}">−</button><span>${entry.quantity}</span><button type="button" data-change="1" data-id="${product.id}">+</button></div>
+                    </div>
+                </div>`;
+            }).join("");
+        }
+
+        function openCart() { document.querySelector(".cart-drawer").classList.add("open"); document.querySelector(".cart-drawer").setAttribute("aria-hidden", "false"); document.querySelector(".overlay").classList.add("show"); }
+        function closeOverlays() { document.querySelector(".cart-drawer").classList.remove("open"); document.querySelector(".cart-drawer").setAttribute("aria-hidden", "true"); document.querySelector(".checkout-modal").classList.remove("open"); document.querySelector(".overlay").classList.remove("show"); }
+
+        function showToast(message) {
+            const toast = document.querySelector(".toast");
+            toast.textContent = message;
+            toast.classList.add("show");
+            setTimeout(() => toast.classList.remove("show"), 2200);
+        }
+
+        function setCategory(category) {
+            activeCategory = category;
+            document.querySelectorAll(".filter-pill").forEach(button => button.classList.toggle("active", button.dataset.category === category));
+            document.querySelectorAll(".category-card").forEach(card => card.classList.toggle("active", card.dataset.category === category));
+            renderProducts();
+            document.getElementById("products").scrollIntoView({ behavior: "smooth", block: "start" });
+        }
+
+        document.querySelectorAll(".filter-pill").forEach(button => button.addEventListener("click", () => setCategory(button.dataset.category)));
+        document.querySelectorAll(".category-card").forEach(card => card.addEventListener("click", () => setCategory(card.dataset.category)));
+        productGrid.addEventListener("click", event => { const button = event.target.closest("button[data-id]"); if (button) addToCart(Number(button.dataset.id)); });
+        cartItems.addEventListener("click", event => { const button = event.target.closest("button[data-change]"); if (button) changeQuantity(Number(button.dataset.id), Number(button.dataset.change)); });
+        document.querySelector(".cart-button").addEventListener("click", openCart);
+        document.querySelector(".drawer-close").addEventListener("click", closeOverlays);
+        document.querySelector(".overlay").addEventListener("click", closeOverlays);
+        document.querySelector(".modal-close").addEventListener("click", closeOverlays);
+
+        document.querySelector(".checkout-button").addEventListener("click", () => {
+            if (!cart.length) { showToast("Your cart is empty"); return; }
+            closeOverlays();
+            document.querySelector(".checkout-modal").classList.add("open");
+            document.querySelector(".overlay").classList.add("show");
+        });
+
+        document.getElementById("checkoutForm").onsubmit = async event => {
+            event.preventDefault();
+            const submitButton = event.target.querySelector("[type='submit']");
+            submitButton.disabled = true;
+            submitButton.firstChild.textContent = "Saving order... ";
+
+            const formData = new FormData(event.target);
+            const items = cart.map(entry => {
+                const product = products.find(item => item.id === entry.id);
+                return { id: product.id, name: product.name, price: product.price, quantity: entry.quantity };
+            });
+            const total = items.reduce((sum, item) => sum + item.price * item.quantity, 0);
+
+            try {
+                const response = await fetch("/api/orders", {
+                    method: "POST",
+                    headers: { "Content-Type": "application/json" },
+                    body: JSON.stringify({
+                        customer: {
+                            name: formData.get("name"),
+                            phone: formData.get("phone"),
+                            address: formData.get("address")
+                        },
+                        items,
+                        total
+                    })
+                });
+                const order = await response.json();
+                if (!response.ok) throw new Error(order.error || "Could not save the order.");
+
+                showToast(`Order ${order.id} received — we will call you shortly`);
+                cart = [];
+                saveCart();
+                renderCart();
+                closeOverlays();
+                event.target.reset();
+            } catch (error) {
+                showToast(error.message);
+            } finally {
+                submitButton.disabled = false;
+                submitButton.firstChild.textContent = "Place order ";
+            }
+        };
+
+        document.querySelector(".search-toggle").addEventListener("click", () => { document.querySelector(".search-panel").classList.add("open"); document.getElementById("searchInput").focus(); });
+        document.querySelector(".search-close").addEventListener("click", () => { document.querySelector(".search-panel").classList.remove("open"); document.getElementById("searchInput").value = ""; renderProducts(); });
+        document.getElementById("searchInput").addEventListener("input", () => { activeCategory = "All"; document.querySelectorAll(".filter-pill").forEach(button => button.classList.toggle("active", button.dataset.category === "All")); renderProducts(); });
+
+        document.querySelector(".menu-button").addEventListener("click", () => document.querySelector(".desktop-nav").classList.toggle("open"));
+
+        renderProducts();
+        renderCart();
+    </script>
+</body>
+</html>  
+<div class="te"></div>
